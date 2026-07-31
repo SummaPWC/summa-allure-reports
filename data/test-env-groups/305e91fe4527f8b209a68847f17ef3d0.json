@@ -1,1 +1,1 @@
-{"id":"305e91fe4527f8b209a68847f17ef3d0","fullName":"tests/features/client.feature.spec.js:19:3","name":"Create a new individual client","status":"broken","testResultsByEnv":{"default":"9def078469b0ee46937928f4661d5208"}}
+{"id":"305e91fe4527f8b209a68847f17ef3d0","fullName":"tests/features/client.feature.spec.js:19:3","name":"Create a new individual client","status":"failed","testResultsByEnv":{"default":"8b9a359c9e4ac8e84231e2bdbbbd50a0"}}
