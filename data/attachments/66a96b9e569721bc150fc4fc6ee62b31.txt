@@ -55,5 +55,6 @@ Call log:
 [2m      - retrying click action[22m
 [2m        - waiting 500ms[22m
     at ClientPage.clickCreateNewMenu (/workspace/summa/Summa/testing/playwright/pages/ClientPage.ts:12:94)
-    at Object.<anonymous> (/workspace/summa/Summa/testing/playwright/tests/step-definitions/client.steps.ts:163:20)
-    at /workspace/summa/Summa/testing/playwright/.features-gen/tests/features/client.feature.spec.js:50:5
+    at ClientPage.createNewClient (/workspace/summa/Summa/testing/playwright/pages/ClientPage.ts:106:16)
+    at Object.<anonymous> (/workspace/summa/Summa/testing/playwright/tests/step-definitions/client.steps.ts:215:20)
+    at /workspace/summa/Summa/testing/playwright/.features-gen/tests/features/client.feature.spec.js:13:5

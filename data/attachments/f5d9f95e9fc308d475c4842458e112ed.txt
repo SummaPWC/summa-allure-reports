@@ -20,7 +20,7 @@ Call log:
 [2m      - <div class="cdk-overlay-backdrop cdk-overlay-dark-backdrop cdk-overlay-backdrop-showing"></div> from <div class="cdk-overlay-container">…</div> subtree intercepts pointer events[22m
 [2m    - retrying click action[22m
 [2m      - waiting 100ms[22m
-[2m    156 × waiting for element to be visible, enabled and stable[22m
+[2m    160 × waiting for element to be visible, enabled and stable[22m
 [2m        - element is visible, enabled and stable[22m
 [2m        - scrolling into view if needed[22m
 [2m        - done scrolling[22m
@@ -47,7 +47,7 @@ Call log:
 [2m      - <div class="cdk-overlay-backdrop cdk-overlay-dark-backdrop cdk-overlay-backdrop-showing"></div> from <div class="cdk-overlay-container">…</div> subtree intercepts pointer events[22m
 [2m    - retrying click action[22m
 [2m      - waiting 100ms[22m
-[2m    156 × waiting for element to be visible, enabled and stable[22m
+[2m    160 × waiting for element to be visible, enabled and stable[22m
 [2m        - element is visible, enabled and stable[22m
 [2m        - scrolling into view if needed[22m
 [2m        - done scrolling[22m
@@ -57,4 +57,4 @@ Call log:
     at ClientPage.clickCreateNewMenu (/workspace/summa/Summa/testing/playwright/pages/ClientPage.ts:12:94)
     at ClientPage.createNewClient (/workspace/summa/Summa/testing/playwright/pages/ClientPage.ts:106:16)
     at Object.<anonymous> (/workspace/summa/Summa/testing/playwright/tests/step-definitions/client.steps.ts:215:20)
-    at /workspace/summa/Summa/testing/playwright/.features-gen/tests/features/client.feature.spec.js:20:5
+    at /workspace/summa/Summa/testing/playwright/.features-gen/tests/features/client.feature.spec.js:13:5
